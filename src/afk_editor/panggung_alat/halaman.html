@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <title>motion graphic</title>
+    <link rel="stylesheet" href="assets/dasar.css" />
+    <link rel="stylesheet" href="assets/panggung.css" />
+    <link rel="stylesheet" href="assets/gaya.css" />
+    <style>
+      html, body, #utama, .full { width: __LEBAR__px; height: __TINGGI__px; }
+      /* palet: ganti nilainya sesuai isi video, jangan menulis warna di gerak.js */
+      :root {
+__PALET__
+      }
+    </style>
+  </head>
+  <body>
+    <div id="utama" data-composition-id="utama" data-afk="utuh" data-duration="__DURASI__" data-width="__LEBAR__" data-height="__TINGGI__">
+      <!-- adegan.js expects these layers; no footage is shown in these looks. -->
+      <div id="stage" class="full" style="display: none"><div id="cam" class="full"><img id="bg" class="full" /><div id="back" class="full"></div><img id="fg" class="full" /><div id="near" class="full"></div></div></div>
+      <div id="pentas" class="full"></div>
+      <div id="front" class="full"></div>
+      <div id="pages" class="full"></div>
+      <div id="top" class="full"></div>
+    </div>
+    <script src="assets/gsap.min.js"></script>
+    <script src="assets/data.js"></script>
+    <script src="assets/adegan.js"></script>
+    <script src="assets/panggung.js"></script>
+    <script src="assets/gaya.js"></script>
+    <script src="gerak.js"></script>
+  </body>
+</html>

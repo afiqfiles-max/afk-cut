@@ -1,0 +1,68 @@
+:root {
+  --gelap1: #0b0d12;
+  --gelap2: #020203;
+  --terang1: #fff;
+  --terang2: #d9c9a8;
+  --aksen1: #fff0c4;
+  --aksen2: #ffb347;
+  --aksen3: #d8641a;
+  --dua1: #ff6a50;
+  --dua2: #a10d12;
+  --tiga1: #dfe9f5;
+  --tiga2: #7f93ab;
+  --kertas1: #f3eedd;
+  --kertas2: #cfc4a4;
+  --sisi: #3a1a04;
+  --sinar: rgb(255 176 80 / .6);
+  --t1: #fffaf0;
+  --t2: #c9b48a;
+  --debu1: rgb(255 220 170);
+  --debu2: rgb(200 215 235);
+  --w1: rgb(255 150 60 / .35);
+  --w2: #3a2a18;
+  --w3: #120c07;
+  --w4: #dfe9f5;
+  --w5: #5b6c80;
+  --w6: rgb(255 236 200 / .25);
+  --w7: rgb(90 50 10 / .5);
+  --w8: rgb(255 40 30 / .7);
+  --w9: rgb(255 40 30 / .6);
+  --w10: rgb(190 20 16 / .5);
+  --w11: rgb(255 50 30 / .75);
+  --w12: rgb(255 244 214 / .95);
+  --w13: rgb(255 180 84 / .5);
+  --w14: rgb(216 100 26 / .16);
+  --w15: #020101;
+  --w16: #0a0504;
+  --w17: #050608;
+  --w18: #010101;
+  --w19: #fff3cf;
+  --w20: #ff9d3c;
+  --w21: #ff7a60;
+  --w22: #b3141a;
+  --w23: #14171d;
+  --w24: #07080b;
+  --w25: #1f150c;
+  --w26: #0b0705;
+  --w27: #000;
+  --w28: rgb(255 232 180 / .95);
+  --w29: rgb(255 180 90 / .3);
+  --w30: #fff;
+  --w31: #ffe9b8;
+  --w32: rgb(255 176 80 / .55);
+  --w33: rgb(255 120 40 / .16);
+  --w34: rgb(255 236 190 / .95);
+  --w35: rgb(255 170 80 / .35);
+  --w36: rgb(255 226 170 / .5);
+  --w37: rgb(255 200 130 / .16);
+}
+#utama { background: linear-gradient(var(--w17), var(--w18)); }
+.tx { font-family: Cormorant; font-weight: 500; letter-spacing: .005em; line-height: 1.05; font-variant-numeric: lining-nums; }
+.tx.k { font-weight: 600; } .tx.api > span { --t1:var(--w19); --t2:var(--w20); } .tx.darah > span { --t1:var(--w21); --t2:var(--w22); }
+.hitam { background: url(tekstur/debu.png) 0 0/900px, radial-gradient(70% 48% at 50% 46%, var(--w23), var(--w24) 60%, var(--w18)); background-blend-mode: soft-light, normal; }
+.hangat { background: url(tekstur/debu.png), radial-gradient(70% 46% at 50% 56%, var(--w25), var(--w26) 58%, var(--w18)); background-blend-mode: soft-light, normal; }
+.sinar { mask-image: radial-gradient(ellipse calc(var(--lr) * 1px) calc(var(--lr) * var(--le, 1) * 1px) at calc(var(--lx) * 1px) calc(var(--ly) * 1px), var(--w27) 0, rgb(0 0 0 / .82) 34%, rgb(0 0 0 / .3) 66%, transparent 100%); }
+.berkas { background: linear-gradient(180deg, var(--w28), var(--w29) 60%, transparent); }
+.inti { border-radius: 50%; background: radial-gradient(circle, var(--w30) 0 8%, var(--w31) 14%, var(--w32) 26%, var(--w33) 48%, transparent 70%); }
+.leret { background: radial-gradient(closest-side, var(--w34), var(--w35) 40%, transparent); }
+.kerucut { background: linear-gradient(0deg, var(--w36), var(--w37) 55%, transparent 95%); clip-path: polygon(49% 100%, 51% 100%, 100% 0, 0 0); }

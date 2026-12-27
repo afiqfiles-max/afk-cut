@@ -1,0 +1,83 @@
+:root {
+  --gelap1: #26463a;
+  --gelap2: #10261e;
+  --terang1: #fff;
+  --terang2: #f0eee8;
+  --kertas1: #fff;
+  --kertas2: #f0eee8;
+  --aksen1: #2f6a52;
+  --aksen2: #1f4e3c;
+  --aksen3: #123528;
+  --dua1: #d9a24a;
+  --dua2: #a86d1c;
+  --tiga1: #f4d23c;
+  --tiga2: #d9a811;
+  --sisi: #0b211a;
+  --sinar: rgb(217 162 74 / .4);
+  --t1: #24483a;
+  --t2: #0f261d;
+  --w1: #fff;
+  --w2: #f1e6d2;
+  --w3: rgb(10 20 12 / .25);
+  --w4: rgb(10 16 10 / .62);
+  --w5: #ece6d6;
+  --w6: #a9d9a0;
+  --w7: #4fa35f;
+  --w8: #22693f;
+  --w9: #0f3a26;
+  --w10: #ff7a5c;
+  --w11: #cf2617;
+  --w12: #6b0c06;
+  --w13: rgb(15 40 26 / .28);
+  --w14: #3b1206;
+  --w15: #c98a4a;
+  --w16: #f2604a;
+  --w17: #c22316;
+  --w18: #7d1009;
+  --w19: #430602;
+  --w20: rgb(40 0 0 / .5);
+  --w21: #d9a24a;
+  --w22: rgb(8 30 4 / .82);
+  --w23: rgb(8 30 4 / .55);
+  --w24: #f4f0dc;
+  --w25: #2f6a52;
+  --w26: #123528;
+  --w27: #c98a34;
+  --w28: #8a5210;
+  --w29: #c4513a;
+  --w30: #7e2414;
+  --w31: #a8651f;
+  --w32: #3c1a08;
+  --w33: #e6e2d4;
+  --w34: #ffffff;
+  --w35: #f6f4ee;
+  --w36: #ebe8de;
+  --w37: #26513f;
+  --w38: #143326;
+  --w39: #0b1f17;
+  --w40: #f8dc5a;
+  --w41: #edbd22;
+  --w42: #d59c10;
+  --w43: #5c6f66;
+  --w44: #a9bfb3;
+  --w45: #5c4508;
+  --w46: #d9d6ca;
+  --w47: #e9e6dc;
+  --w48: rgb(20 30 24 / .28);
+  --w49: rgb(20 30 24 / .2);
+  --w50: #fffdf6;
+  --w51: #efe9d8;
+}
+.hal { background: linear-gradient(160deg, var(--w34), var(--w35) 70%, var(--w36)); }
+.gel { background: linear-gradient(160deg, var(--w37), var(--w38) 60%, var(--w39)); --t1:var(--w1); --t2:var(--w33); }
+.kun { background: linear-gradient(160deg, var(--w40), var(--w41) 60%, var(--w42)); }
+.tx { font-family: Manrope; font-weight: 700; letter-spacing: -.055em; }
+.kop { position: absolute; left: 60px; right: 60px; display: flex; justify-content: space-between; font: 650 32px Manrope; letter-spacing: -.01em; color: var(--w43); }
+.gel .kop { color: var(--w44); } .kun .kop { color: var(--w45); }
+.gt { position: absolute; background: linear-gradient(90deg, var(--w46), var(--w47)); }
+.pt { overflow: hidden; position: absolute; }
+.pt img { position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; }
+.bung { border-radius: 10px; background: linear-gradient(100deg, rgb(255 255 255 / .28), transparent 16% 78%, rgb(0 0 0 / .28)), var(--bw); box-shadow: 0 40px 60px var(--w48), 0 6px 12px var(--w49); }
+.bung::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 46px; background: linear-gradient(180deg, rgb(0 0 0 / .22), rgb(255 255 255 / .16)); }
+.lab { position: absolute; left: 12%; right: 12%; top: 22%; bottom: 16%; background: linear-gradient(170deg, var(--w50), var(--w51)); display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 14px 8px; font: 750 30px/1.02 Manrope; letter-spacing: -.04em; color: var(--w38); text-align: center; overflow: hidden; }
+.lab img { width: 50%; }

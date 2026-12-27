@@ -1,0 +1,15 @@
+/* Seated speaker, words on the chest: small white lines and one hot key word. */
+:root {
+  --terang1: #ffffff; --terang2: #e4e7ee;
+  --aksen1: #ffc65c; --aksen2: #ff8a2b; --aksen3: #f0501a;
+  --dua1: #ff6a5e; --dua2: #d3142f;
+  --tiga1: #a6e0d9; --tiga2: #3f9c96;
+  --gelap1: #1d3a55; --gelap2: #060d18;
+  --kertas1: #ffffff; --kertas2: #e3ddd2;
+  --sisi: #a5330a; --sinar: #ff7a26;
+}
+#shade { background: linear-gradient(180deg, transparent 46%, rgb(4 7 12 / .5) 62%, rgb(4 7 12 / .36) 80%, transparent 96%); }
+.c { font-size: calc(64 * var(--u)); font-weight: 600; letter-spacing: -.045em; }
+.m { font-size: calc(94 * var(--u)); font-weight: 800; }
+.h { font-size: calc(172 * var(--u)); font-weight: 850; letter-spacing: -.06em; text-transform: uppercase; }
+.h span { filter: drop-shadow(0 0 16px color-mix(in srgb, var(--sinar) 55%, transparent)); }

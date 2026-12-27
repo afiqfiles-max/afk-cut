@@ -1,0 +1,18 @@
+/* Elegant and exclusive: engraved gold lines on near-black or paper, brush words, over the
+   dynamic look or any other footage. */
+:root {
+  --terang1: #fbf6ec; --terang2: #dccfb8;
+  --aksen1: #f3dfae; --aksen2: #cda75f; --aksen3: #9a7434;
+  --dua1: #fbf6ec; --dua2: #cbbb9f;
+  --tiga1: #b9a37a; --tiga2: #6d5932;
+  --gelap1: #2b261e; --gelap2: #0c0a07;
+  --kertas1: #fbf7ef; --kertas2: #ddd2bf;
+  --sisi: #6a4d1c; --sinar: #e7c47a;
+}
+.c { font-size: calc(92 * var(--u)); font-family: Kuas; font-weight: 400; letter-spacing: 0; }
+.m { font-size: calc(120 * var(--u)); font-weight: 800; }
+.h { font-size: calc(182 * var(--u)); font-weight: 900; letter-spacing: -.045em; text-transform: uppercase; }
+.emas { fill: none; stroke: var(--aksen2); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.tinta { fill: none; stroke: var(--gelap2); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+.bingkai { position: absolute; inset: 14px; border: 2px solid var(--aksen2); opacity: .75; border-radius: inherit; }
+.ink .h span { background-image: linear-gradient(176deg, var(--gelap1) 10%, var(--gelap2) 90%); }

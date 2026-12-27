@@ -1,0 +1,15 @@
+/* Quiet studio: the room is dimmed, ivory words, tiny spaced capitals against very large type. */
+:root {
+  --terang1: #fffdf8; --terang2: #dcd3c4;
+  --aksen1: #fffdf8; --aksen2: #f1e9db; --aksen3: #c8baa2;
+  --dua1: #f3dcae; --dua2: #b98d45;
+  --tiga1: #d5d9df; --tiga2: #8b939e;
+  --gelap1: #2c2822; --gelap2: #0c0b09;
+  --kertas1: #fffdf9; --kertas2: #e6dfd3;
+  --sisi: #8d7f68; --sinar: #ffdf9f;
+}
+#shade { background: radial-gradient(75% 60% at 50% 40%, transparent 45%, rgb(0 0 0 / .4)), linear-gradient(180deg, transparent 50%, rgb(0 0 0 / .4) 74%, rgb(0 0 0 / .25)); }
+.c { font-size: calc(42 * var(--u)); font-weight: 640; letter-spacing: .075em; text-transform: uppercase; gap: .42em; }
+.m { font-size: calc(112 * var(--u)); font-weight: 600; letter-spacing: -.05em; }
+.h { font-size: calc(208 * var(--u)); font-weight: 600; letter-spacing: -.058em; }
+.ink .h span { background-image: linear-gradient(176deg, var(--gelap1) 10%, var(--gelap2) 90%); }

@@ -1,0 +1,13 @@
+@font-face { font-family: Archivo; src: url("huruf/Archivo.ttf"); font-weight: 100 900; font-stretch: 62% 125%; }
+@font-face { font-family: Cormorant; src: url("huruf/Cormorant.ttf"); font-weight: 300 700; }
+@font-face { font-family: Anton; src: url("huruf/Anton.ttf"); }
+@font-face { font-family: Mont; src: url("huruf/Montserrat-Italic.ttf"); font-weight: 100 900; font-style: italic; }
+@font-face { font-family: Manrope; src: url("huruf/Manrope.ttf"); font-weight: 200 800; }
+@font-face { font-family: Bebas; src: url("huruf/BebasNeue.ttf"); }
+#pentas { overflow: hidden; }
+.g { position: absolute; }
+.g > img { display: block; width: 100%; }
+.layar { left: 0; top: 0; width: 1080px; height: 1920px; }
+.tx { position: absolute; line-height: 1; }
+.tx > span { position: relative; display: inline-block; white-space: pre; padding: .12em .1em .24em; margin: -.12em -.1em -.24em; color: transparent; -webkit-background-clip: text; background-clip: text; background-image: linear-gradient(176deg, var(--t1) 15%, var(--t2) 90%); }
+.draf .pendar { filter: none !important; }

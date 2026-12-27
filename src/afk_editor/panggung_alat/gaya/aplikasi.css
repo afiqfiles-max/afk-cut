@@ -1,0 +1,80 @@
+:root {
+  --gelap1: #12382c;
+  --gelap2: #071813;
+  --terang1: #fff;
+  --terang2: #eaf4ee;
+  --kertas1: #fff;
+  --kertas2: #eef3ef;
+  --aksen1: #5be3a0;
+  --aksen2: #17b46c;
+  --aksen3: #0a8a50;
+  --dua1: #ff8f6b;
+  --dua2: #e24a2b;
+  --tiga1: #d8ff8e;
+  --tiga2: #9fe03a;
+  --sisi: #05663a;
+  --sinar: rgb(40 220 130 / .55);
+  --t1: #1d2b25;
+  --t2: #0a120e;
+  --w1: #b3402c;
+  --w2: #5a3017;
+  --w3: #2c140a;
+  --w4: #1f0d06;
+  --w5: #17b46c;
+  --w6: #0a8a50;
+  --w7: #050706;
+  --w8: #151b18;
+  --w9: #12201a;
+  --w10: #dde6e0;
+  --w11: rgb(40 220 130 / .5);
+  --w12: #fff;
+  --w13: #eef3ef;
+  --w14: #e2eae4;
+  --w15: #17483a;
+  --w16: #0b2920;
+  --w17: #061813;
+  --w18: #6b3a1c;
+  --w19: #3a1c0c;
+  --w20: #221007;
+  --w21: #cfe6da;
+  --w22: rgb(4 30 20 / .22);
+  --w23: rgb(4 30 20 / .1);
+  --w24: #5be3a0;
+  --w25: rgb(20 180 108 / .45);
+  --w26: #6d7f76;
+  --w27: rgb(60 120 180 / .22);
+  --w28: #fffdf4;
+  --w29: #f3ecd8;
+  --w30: #2a3550;
+  --w31: #f1f5f2;
+  --w32: #e4ebe6;
+  --w33: #d4ded7;
+  --w34: rgb(190 210 200 / .65);
+  --w35: rgb(0 30 18 / .35);
+  --w36: rgb(20 60 44 / .22);
+  --w37: #55605a;
+  --w38: #1a201d;
+  --w39: #0c100e;
+  --w40: #6a766f;
+  --w41: rgb(4 30 20 / .35);
+  --w42: #f0f5f1;
+  --w43: rgb(40 205 125 / .6);
+  --w44: rgb(216 255 142 / .85);
+  --w45: rgb(159 224 58 / .55);
+}
+.putih { background: radial-gradient(90% 60% at 50% 42%, var(--w12), var(--w13) 80%, var(--w14)); }
+.hijau { background: radial-gradient(90% 60% at 50% 45%, var(--w15), var(--w16) 65%, var(--w17)); }
+.kopi { background: radial-gradient(70% 50% at 45% 42%, var(--w18), var(--w19) 60%, var(--w20)); }
+.tx { font-family: InterV; font-weight: 640; letter-spacing: -.045em; line-height: 1.12; }
+.tx.p > span { --t1:var(--w12); --t2:var(--w21); }
+.s { overflow: hidden; background: linear-gradient(165deg, var(--w12), var(--w13)); box-shadow: 0 34px 80px var(--w22), 0 2px 6px var(--w23), inset 0 1px 0 var(--w12); color: var(--w9); font-weight: 560; letter-spacing: -.03em; }
+.s.hj { background: linear-gradient(165deg, var(--w24), var(--w5) 50%, var(--w6)); box-shadow: 0 24px 70px var(--w25), inset 0 2px 0 rgb(255 255 255 / .45); color: var(--w12); }
+.a { position: absolute; white-space: nowrap; line-height: 1.2; }
+.abu { color: var(--w26); }
+.buku { background: repeating-linear-gradient(transparent 0 106px, var(--w27) 106px 109px), linear-gradient(165deg, var(--w28), var(--w29)); font-family: Kuas; color: var(--w30); letter-spacing: 0; }
+.kolom { position: absolute; border-radius: 30px; background: linear-gradient(170deg, var(--w31), var(--w32)); box-shadow: inset 0 0 0 2px var(--w33); }
+.jari { border-radius: 50%; background: radial-gradient(circle at 40% 35%, rgb(255 255 255 / .95), var(--w34)); box-shadow: 0 12px 30px var(--w35), 0 0 0 3px var(--w36); }
+.badan { border-radius: 110px; background: linear-gradient(100deg, var(--w37), var(--w38) 5%, var(--w39) 50%, var(--w38) 95%, var(--w40)); box-shadow: 0 60px 120px var(--w41); }
+.kaca3 { position: absolute; inset: 20px; border-radius: 92px; overflow: hidden; background: linear-gradient(var(--w12), var(--w42)); }
+.gelang { border-radius: 50%; border: 5px solid var(--w43); }
+.sorot { background: linear-gradient(90deg, var(--w44), var(--w45)); border-radius: 12px; }

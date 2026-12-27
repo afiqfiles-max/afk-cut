@@ -1,0 +1,16 @@
+/* Conversation: leaning warm type on the lower third, light leaks at changes of subject. */
+:root {
+  --terang1: #ffffff; --terang2: #ffe9d2;
+  --aksen1: #ffd27a; --aksen2: #ff9a2b; --aksen3: #f2590c;
+  --dua1: #ffb0a0; --dua2: #d8452c;
+  --tiga1: #ffe7b0; --tiga2: #d79a3c;
+  --gelap1: #40291b; --gelap2: #100906;
+  --kertas1: #fffaf0; --kertas2: #f0ddc2;
+  --sisi: #97310a; --sinar: #ff8a1e;
+}
+#shade { background: linear-gradient(rgb(10 5 3 / .8), rgb(10 5 3 / 0) 15%, rgb(10 5 3 / 0) 47%, rgb(10 5 3 / .62) 66%, rgb(10 5 3 / .92) 92%); }
+.r { transform: skewX(-7deg); }
+.c { font-size: calc(68 * var(--u)); font-weight: 620; }
+.h { font-size: calc(168 * var(--u)); font-weight: 860; letter-spacing: -.05em; line-height: 1.02; }
+.h span { filter: drop-shadow(0 0 14px color-mix(in srgb, var(--sinar) 55%, transparent)); }
+.avatar { position: absolute; border-radius: 50%; overflow: hidden; border: 5px solid var(--aksen2); box-shadow: 0 0 34px var(--sinar); background: linear-gradient(160deg, var(--gelap1), var(--gelap2)); }

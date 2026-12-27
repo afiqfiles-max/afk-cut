@@ -1,0 +1,10 @@
+{
+  "name": "afk-editor-grafis",
+  "private": true,
+  "description": "Pinned tools for motion graphics, used only by `afk grafis`",
+  "engines": { "node": ">=22.19" },
+  "dependencies": {
+    "hyperframes": "0.10.69",
+    "playwright": "1.66.1"
+  }
+}

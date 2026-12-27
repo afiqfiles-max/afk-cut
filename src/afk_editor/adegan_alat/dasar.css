@@ -1,0 +1,83 @@
+/* Shared by every look. Colours only come from the palette variables in index.html. */
+@font-face { font-family: InterV; src: url("Inter.woff2") format("woff2"); font-weight: 100 900; }
+@font-face { font-family: Kuas; src: url("Kaushan.ttf"); }
+* { box-sizing: border-box; margin: 0; }
+html, body { overflow: hidden; background: linear-gradient(var(--gelap1), var(--gelap2)); }
+#utama { position: relative; overflow: hidden; font-family: InterV; color: var(--terang1); --u: calc(min(__LEBAR__px, __TINGGI__px) / 1080); }
+.full { position: absolute; left: 0; top: 0; }
+.full.pg { overflow: hidden; }
+#fg { display: none; }
+#bg, #fg { object-fit: cover; }
+#wall { position: absolute; left: 0; top: 0; }
+#bg, #wall { filter: var(--ruang, none); }
+.mv { position: absolute; }
+.ic { display: flex; align-items: center; justify-content: center; }
+
+.nomor { position: absolute; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 740; }
+svg { display: block; overflow: visible; }
+
+.st { position: absolute; left: 0; width: 100%; display: flex; flex-direction: column; align-items: center; }
+.st.ikut { left: 0; top: 0 !important; width: max-content; transform-origin: 0 0; }
+.st.kiri { align-items: flex-start; padding-left: 9%; }
+.r { display: flex; justify-content: center; align-items: baseline; white-space: nowrap; gap: .2em; line-height: 1; }
+/* Room for the tail of a g or y above the next line. */
+.h:not(:last-child), .m:not(:last-child) { margin-bottom: .1em; }
+/* The colour is painted on every word, with room for descenders and for tight letters. */
+.r span { display: inline-block; padding: .04em .07em .18em; margin: -.04em -.07em -.18em; color: transparent; -webkit-background-clip: text; background-clip: text; background-image: linear-gradient(176deg, var(--terang1) 20%, var(--terang2) 90%); }
+.c { font-size: calc(62 * var(--u)); font-weight: 620; letter-spacing: -.03em; }
+.m { font-size: calc(96 * var(--u)); font-weight: 780; letter-spacing: -.045em; }
+.h { font-size: calc(176 * var(--u)); font-weight: 860; letter-spacing: -.055em; line-height: .92; }
+.q { font-size: calc(150 * var(--u)); font-family: Kuas; font-weight: 400; line-height: 1.08; }
+.h span, .q span { background-image: linear-gradient(176deg, var(--aksen1) 12%, var(--aksen2) 50%, var(--aksen3) 92%); }
+.w1 span { background-image: linear-gradient(176deg, var(--aksen1) 12%, var(--aksen3) 92%); }
+.w2 span { background-image: linear-gradient(176deg, var(--dua1) 12%, var(--dua2) 92%); }
+.w3 span { background-image: linear-gradient(176deg, var(--tiga1) 12%, var(--tiga2) 92%); }
+.ink .c span, .ink .m span { background-image: linear-gradient(176deg, var(--gelap1) 10%, var(--gelap2) 90%); }
+/* Text on footage needs a soft dark edge, or it drowns in a bright shirt. */
+#near .st, #front .st, #back .st { filter: drop-shadow(0 3px 9px rgb(0 0 0 / .5)); }
+#pages .st { filter: none; }
+/* Glow on paper only looks like a smudge. */
+.pg.terang .h span { filter: none; }
+
+/* depth: raised letters and things, and light that spills over */
+.timbul span, .mv.timbul { filter: drop-shadow(0 3px 0 var(--sisi)) drop-shadow(0 3px 0 var(--sisi)) drop-shadow(0 3px 0 var(--sisi)) drop-shadow(0 16px 16px rgb(0 0 0 / .38)); }
+.pendar { filter: drop-shadow(0 0 10px var(--sinar)) drop-shadow(0 0 34px var(--sinar)); }
+.ruang { position: absolute; perspective: 1500px; }
+.balok, .balok * { transform-style: preserve-3d; }
+.balok { position: absolute; }
+.muka { position: absolute; background: linear-gradient(150deg, var(--aksen1), var(--aksen2) 45%, var(--aksen3)); }
+.muka.atas { background: linear-gradient(120deg, var(--terang1), var(--aksen1)); }
+.muka.kanan, .muka.kiri { background: linear-gradient(180deg, var(--aksen3), var(--sisi)); }
+.muka.belakang, .muka.bawah { background: linear-gradient(180deg, var(--sisi), var(--gelap2)); }
+.bayang { position: absolute; border-radius: 50%; background: radial-gradient(closest-side, rgb(0 0 0 / .5), transparent); }
+
+/* surfaces */
+.kartu { position: absolute; border-radius: 44px; background: linear-gradient(155deg, var(--kertas1), var(--kertas2)); box-shadow: 0 30px 70px rgb(0 0 0 / .3), inset 0 2px 0 rgb(255 255 255 / .7); }
+.foto { overflow: hidden; border: 8px solid var(--kertas1); }
+.foto img, .avatar img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.kaca { position: absolute; border-radius: 40px; background: linear-gradient(150deg, var(--gelap1), var(--gelap2)); box-shadow: 0 26px 64px rgb(0 0 0 / .5), 0 0 34px var(--sinar), inset 0 2px 0 rgb(255 255 255 / .16); }
+.isi-aksen { background: linear-gradient(165deg, var(--aksen1), var(--aksen2) 45%, var(--aksen3)); }
+.isi-dua { background: linear-gradient(165deg, var(--dua1), var(--dua2)); }
+.isi-tiga { background: linear-gradient(165deg, var(--tiga1), var(--tiga2)); }
+.isi-pudar { background: linear-gradient(90deg, color-mix(in srgb, var(--gelap1) 34%, transparent), color-mix(in srgb, var(--gelap2) 18%, transparent)); }
+.garis { position: absolute; border-radius: 99px; }
+.pg .isi { position: absolute; inset: 0; transform-origin: 50% 46%; }
+.lipat { position: absolute; inset: -14%; }
+.lipatan { position: absolute; width: 74%; height: 62%; border-radius: 50%; }
+.pg.terang { background: radial-gradient(80% 60% at 50% 45%, var(--kertas1), var(--kertas2)); }
+.pg.gelap { background: radial-gradient(85% 60% at 50% 54%, var(--gelap1), var(--gelap2)); }
+.pg.aksen { background: radial-gradient(80% 60% at 50% 45%, var(--aksen2), var(--aksen3)); }
+.pg.dua { background: radial-gradient(80% 60% at 50% 45%, var(--dua1), var(--dua2)); }
+.pg.tiga { background: radial-gradient(80% 60% at 50% 45%, var(--tiga1), var(--tiga2)); }
+.pg.dua .n0, .pg.tiga .n0 { background: radial-gradient(closest-side, rgb(255 255 255 / .16), transparent); }
+.pg.dua .n1, .pg.tiga .n1 { background: radial-gradient(closest-side, rgb(0 0 0 / .2), transparent); }
+.pg.terang .n0 { background: radial-gradient(closest-side, color-mix(in srgb, var(--kertas2) 84%, black), transparent); }
+.pg.terang .n1 { background: radial-gradient(closest-side, var(--kertas1), transparent); }
+.pg.gelap .n0 { background: radial-gradient(closest-side, color-mix(in srgb, var(--gelap1) 78%, var(--aksen3)), transparent); }
+.pg.gelap .n1 { background: radial-gradient(closest-side, var(--gelap2), transparent); }
+.pg.aksen .n0 { background: radial-gradient(closest-side, var(--aksen1), transparent); opacity: .5; }
+.pg.aksen .n1 { background: radial-gradient(closest-side, color-mix(in srgb, var(--aksen3) 82%, black), transparent); }
+.bocor { position: absolute; inset: -10% -45%; mix-blend-mode: screen; background: radial-gradient(38% 58% at 34% 42%, var(--sinar), transparent), radial-gradient(30% 70% at 62% 60%, var(--aksen2), transparent), radial-gradient(22% 40% at 50% 30%, var(--terang1), transparent); }
+
+/* A draft shows the same layout without the slow light. */
+.draf .pendar, .draf .timbul span, .draf .mv.timbul, .draf #near .st, .draf #front .st, .draf #back .st { filter: none; }

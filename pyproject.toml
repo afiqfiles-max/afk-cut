@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "afk-editor"
+version = "0.1.0"
+description = "Skill Claude Code yang mengubah video mentah menjadi MP4 siap tayang"
+requires-python = ">=3.10,<3.14"
+dependencies = [
+  "faster-whisper>=1.2",
+  "numpy",
+  "opencv-python-headless",
+  "librosa",
+  "soundfile",
+  "pillow",
+  "onnxruntime",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[project.scripts]
+afk = "afk_editor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+afk_editor = ["grafis_alat/*", "adegan_alat/*", "adegan_alat/*/*", "panggung_alat/*", "panggung_alat/*/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-m 'not nyata'"
+markers = ["nyata: butuh footage asli atau model transkripsi sungguhan"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "BLE", "S110"]

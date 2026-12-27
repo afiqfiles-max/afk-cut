@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <title>__NAMA__</title>
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      * { box-sizing: border-box; margin: 0; }
+      html, body { width: __LEBAR__px; height: __TINGGI__px; overflow: hidden; background: __LATAR__; }
+      #utama { position: relative; width: __LEBAR__px; height: __TINGGI__px; overflow: hidden; }
+      #aman { position: absolute; left: __KIRI__px; right: __KIRI__px; top: __ATAS__px; bottom: __BAWAH__px; }
+      body { font-family: Montserrat, sans-serif; color: #fff; }
+    </style>
+  </head>
+  <body>
+    <div
+      id="utama"
+      data-composition-id="utama"
+      data-afk="__JENIS__"
+      data-start="0"
+      data-duration="__DURASI__"
+      data-width="__LEBAR__"
+      data-height="__TINGGI__"
+      data-motion-blur="on"
+    >
+      <section id="adegan-1" class="clip" data-start="0" data-duration="__DURASI__" data-track-index="1">
+        <div id="aman"></div>
+      </section>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines = window.__timelines || {};
+      window.__timelines["utama"] = tl;
+    </script>
+  </body>
+</html>
