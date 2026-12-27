@@ -28,7 +28,7 @@ Claude reads image sheets and a transcript of your footage instead of guessing f
 
 ## Gallery
 
-Three kinds of video, six styles each. All tiles are short, silent pieces of finished renders. The talking head footage belongs to its original creators and is shown only to demonstrate the editing styles ([credits](KREDIT-KODE.md)). One video can combine up to three styles.
+Three kinds of video, six styles each. All tiles are short, silent pieces of finished renders. One video can combine up to three styles.
 
 ### Talking head
 

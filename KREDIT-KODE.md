@@ -13,9 +13,6 @@ Belum ada kode yang disalin dari repo lain.
 - `gaya/brand.webp`, `gaya/aplikasi.webp`, `gaya/infografis.webp`: digambar dengan kode. Nama merek di dalamnya rekaan.
 - Huruf di contoh: Anton, Archivo, Bebas Neue, Cormorant Garamond, Instrument Serif, Inter, Kaushan Script, Manrope, dan Montserrat, semuanya SIL Open Font License 1.1.
 
-### Rekaman talking head
-`gaya/duduk.webp`, `gaya/studio.webp`, `gaya/tutorial.webp`, `gaya/warna.webp`, `gaya/podcast.webp`, dan `gaya/mewah.webp` memakai potongan pendek tanpa suara dari video milik orang lain, hanya untuk menunjukkan gaya suntingannya. Rekamannya tetap milik pembuat aslinya dan tidak termasuk lisensi MIT. Orang di dalamnya tidak terkait dengan proyek ini. Pemiliknya bisa meminta potongan itu dihapus lewat [Issues](https://github.com/afiqfiles-max/afk-cut/issues).
-
 ### Rekaman highlight
 `gaya/recap.webp` dan `gaya/konser.webp` memakai rekaman CC BY-SA 4.0, jadi kedua file itu juga berlisensi [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), bukan MIT. `gaya/editorial.webp` memakai rekaman CC BY 3.0. Klip Coverr memakai [Coverr License](https://coverr.co/license). Semuanya dipotong, diwarnai, dan diberi teks.
 
