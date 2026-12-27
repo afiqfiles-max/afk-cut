@@ -1,82 +1,86 @@
 <div align="center">
 
-<img src="docs/sampul.svg" alt="Tulisan afk-cut terbelah garis potong. Di bawahnya timeline: bagian yang diam, eee, dan diulang dicoret merah lalu dibuang, sisanya dirapatkan dan diberi teks" width="100%">
+<img src="docs/sampul.svg" alt="The word afk-cut sliced by a cut line. Below it a timeline: silence, ums and retakes are crossed out in red and removed, the rest closes up and gets captions" width="100%">
 
 # afk-cut
 
-**Kamu AFK. Claude yang memotong videonya.**
+**You go AFK. Claude cuts the video.**
 
-Skill untuk [Claude Code](https://code.claude.com) yang mengubah satu folder rekaman menjadi MP4 siap tayang.
-Sebut foldernya, jawab 3-5 pertanyaan, lalu tonton hasilnya. Revisi lewat chat: "0:14 kelamaan".
+A skill for [Claude Code](https://code.claude.com) that turns one folder of footage into an MP4 ready to post.
+Name the folder, answer 3-5 questions, then watch the result. Revise by chat: "0:14 drags".
 
-[![lisensi MIT](https://img.shields.io/badge/lisensi-MIT-ff4433?style=flat-square&labelColor=222427)](LICENSE)
-[![Windows 11](https://img.shields.io/badge/Windows-11-93a9ff?style=flat-square&labelColor=222427)](#pasang-di-windows)
-[![biaya render gratis](https://img.shields.io/badge/biaya%20render-gratis-57c795?style=flat-square&labelColor=222427)](#kebutuhan)
-[![keluaran MP4 25 fps](https://img.shields.io/badge/keluaran-MP4%2025%20fps-ffd84d?style=flat-square&labelColor=222427)](#yang-bisa-dibuat)
+[![license MIT](https://img.shields.io/badge/license-MIT-ff4433?style=flat-square&labelColor=222427)](LICENSE)
+[![Windows 11](https://img.shields.io/badge/Windows-11-93a9ff?style=flat-square&labelColor=222427)](#install-on-windows)
+[![render cost free](https://img.shields.io/badge/render%20cost-free-57c795?style=flat-square&labelColor=222427)](#requirements)
+[![output 25 fps MP4](https://img.shields.io/badge/output-25%20fps%20MP4-ffd84d?style=flat-square&labelColor=222427)](#gallery)
 
-[Cara kerja](#cara-kerja) · [Yang bisa dibuat](#yang-bisa-dibuat) · [Pemeriksaan](#yang-diperiksa-sebelum-diserahkan) · [Pasang](#pasang-di-windows) · [Pakai](#pakai) · [Batasan](#batasan)
+[How it works](#how-it-works) · [Gallery](#gallery) · [Checks](#checked-before-delivery) · [Install](#install-on-windows) · [Use](#use) · [Limits](#limits)
 
 </div>
 
 ---
 
-## Cara kerja
+## How it works
 
-<img src="docs/alur.svg" alt="Kamu menyebut folder, menjawab 3-5 pertanyaan, lalu menonton hasil. Di antaranya Claude menonton rekaman, menyusun potongan, merender, mengukur, dan mengkritik paling banyak dua kali" width="100%">
+<img src="docs/alur.svg" alt="You name a folder, answer 3-5 questions, then watch the result. In between, Claude reviews the footage, plans the cuts, renders, measures and critiques at most twice" width="100%">
 
-Claude membaca lembar gambar dan transkrip rekamanmu, bukan menebak dari nama file. Potongan yang dipilih ditulis di rencana, lengkap dengan alasannya. Yang dibuang juga dicatat di `dibuang.md`, jadi kamu bisa minta satu bagian dikembalikan.
+Claude reads image sheets and a transcript of your footage instead of guessing from file names. Each chosen cut goes into a plan with its reason. Each discarded part is listed in `dibuang.md`, so you can ask for one back.
 
-## Yang bisa dibuat
+## Gallery
 
-Ada 21 gaya, dan satu video boleh menggabungkan sampai tiga. Gaya highlight dan motion graphic hanya untuk 9:16.
+Three kinds of video, six styles each. All tiles are short, silent pieces of finished renders. The talking head footage belongs to its original creators and is shown only to demonstrate the editing styles ([credits](KREDIT-KODE.md)). One video can combine up to three styles.
 
-### Motion graphic dari rekaman suara
-
-Kirim suaranya, gambarnya dibuat mengikuti kata. Keenam contoh ini potongan hasil render skill ini, tanpa suara:
+### Talking head
 
 <table>
-<tr><td align="center" valign="top" width="33%"><img src="docs/gaya/kolase.webp" alt="Contoh bergerak gaya kolase: potongan foto dan kertas di atas meja" width="100%"><br><b>kolase</b><br><sub>potongan foto dan kertas di atas meja</sub></td><td align="center" valign="top" width="33%"><img src="docs/gaya/gelap.webp" alt="Contoh bergerak gaya gelap: satu benda bercahaya di ruang gelap" width="100%"><br><b>gelap</b><br><sub>satu benda bercahaya di ruang gelap</sub></td><td align="center" valign="top" width="33%"><img src="docs/gaya/aplikasi.webp" alt="Contoh bergerak gaya aplikasi: layar HP, ketikan, dan tombol" width="100%"><br><b>aplikasi</b><br><sub>layar HP, ketikan, dan tombol</sub></td></tr>
-<tr><td align="center" valign="top" width="33%"><img src="docs/gaya/huruf.webp" alt="Contoh bergerak gaya huruf: kata raksasa di antara benda" width="100%"><br><b>huruf</b><br><sub>kata raksasa di antara benda</sub></td><td align="center" valign="top" width="33%"><img src="docs/gaya/brand.webp" alt="Contoh bergerak gaya brand: halaman rapi dengan warna merek" width="100%"><br><b>brand</b><br><sub>halaman rapi dengan warna merek</sub></td><td align="center" valign="top" width="33%"><img src="docs/gaya/infografis.webp" alt="Contoh bergerak gaya infografis: angka, ikon, dan jalur" width="100%"><br><b>infografis</b><br><sub>angka, ikon, dan jalur</sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><img src="docs/gaya/duduk.webp" alt="Talking head, duduk style: seated: hot key words on the chest" width="100%"><br><b>duduk</b><br><sub>seated: hot key words on the chest</sub></td><td align="center" valign="top" width="33%"><img src="docs/gaya/studio.webp" alt="Talking head, studio style: tiny capitals against very large words" width="100%"><br><b>studio</b><br><sub>tiny capitals against very large words</sub></td><td align="center" valign="top" width="33%"><img src="docs/gaya/tutorial.webp" alt="Talking head, tutorial style: words and cards above the head" width="100%"><br><b>tutorial</b><br><sub>words and cards above the head</sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><img src="docs/gaya/warna.webp" alt="Talking head, warna style: fat coloured words that follow the speaker" width="100%"><br><b>warna</b><br><sub>fat coloured words that follow the speaker</sub></td><td align="center" valign="top" width="33%"><img src="docs/gaya/podcast.webp" alt="Talking head, podcast style: leaning type, glowing lines behind the head" width="100%"><br><b>podcast</b><br><sub>leaning type, glowing lines behind the head</sub></td><td align="center" valign="top" width="33%"><img src="docs/gaya/mewah.webp" alt="Talking head, mewah style: gold details for homes and products" width="100%"><br><b>mewah</b><br><sub>gold details for homes and products</sub></td></tr>
 </table>
 
-### Orang bicara ke kamera
+### Event highlight
 
-<img src="docs/gaya-orang.svg" alt="Sketsa delapan gaya orang bicara: polos, dinamis, duduk, studio, tutorial, warna, podcast, mewah" width="100%">
+<table>
+<tr><td align="center" valign="top" width="33%"><img src="docs/gaya/recap.webp" alt="Highlight, recap style: black-and-white hits, titles standing on the floor" width="100%"><br><b>recap</b><br><sub>black-and-white hits, titles standing on the floor</sub></td><td align="center" valign="top" width="33%"><img src="docs/gaya/konser.webp" alt="Highlight, konser style: neon behind the performer, light beams" width="100%"><br><b>konser</b><br><sub>neon behind the performer, light beams</sub></td><td align="center" valign="top" width="33%"><img src="docs/gaya/kinetik.webp" alt="Highlight, kinetik style: frozen poses, measuring lines, camera grids" width="100%"><br><b>kinetik</b><br><sub>frozen poses, measuring lines, camera grids</sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><img src="docs/gaya/perjalanan.webp" alt="Highlight, perjalanan style: long shots, titles behind the scenery" width="100%"><br><b>perjalanan</b><br><sub>long shots, titles behind the scenery</sub></td><td align="center" valign="top" width="33%"><img src="docs/gaya/majalah.webp" alt="Highlight, majalah style: paper cutouts, film strips, printed photos" width="100%"><br><b>majalah</b><br><sub>paper cutouts, film strips, printed photos</sub></td><td align="center" valign="top" width="33%"><img src="docs/gaya/editorial.webp" alt="Highlight, editorial style: brush strokes on paper, quiet captions" width="100%"><br><b>editorial</b><br><sub>brush strokes on paper, quiet captions</sub></td></tr>
+</table>
 
-### Highlight acara
+### Motion graphic from a voice recording
 
-<img src="docs/gaya-acara.svg" alt="Sketsa tujuh gaya highlight: polos, recap, konser, kinetik, perjalanan, majalah, editorial" width="100%">
+<table>
+<tr><td align="center" valign="top" width="33%"><img src="docs/gaya/kolase.webp" alt="Motion graphic, kolase style: cut paper and prints on a table" width="100%"><br><b>kolase</b><br><sub>cut paper and prints on a table</sub></td><td align="center" valign="top" width="33%"><img src="docs/gaya/gelap.webp" alt="Motion graphic, gelap style: one glowing object in a dark room" width="100%"><br><b>gelap</b><br><sub>one glowing object in a dark room</sub></td><td align="center" valign="top" width="33%"><img src="docs/gaya/aplikasi.webp" alt="Motion graphic, aplikasi style: phone screens, typing, buttons" width="100%"><br><b>aplikasi</b><br><sub>phone screens, typing, buttons</sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><img src="docs/gaya/huruf.webp" alt="Motion graphic, huruf style: giant words between real objects" width="100%"><br><b>huruf</b><br><sub>giant words between real objects</sub></td><td align="center" valign="top" width="33%"><img src="docs/gaya/brand.webp" alt="Motion graphic, brand style: clean pages in brand colours" width="100%"><br><b>brand</b><br><sub>clean pages in brand colours</sub></td><td align="center" valign="top" width="33%"><img src="docs/gaya/infografis.webp" alt="Motion graphic, infografis style: numbers, icons and paths" width="100%"><br><b>infografis</b><br><sub>numbers, icons and paths</sub></td></tr>
+</table>
 
-Dua baris di atas adalah sketsa susunan, bukan hasil render. Video uji untuk gaya itu berisi orang sungguhan, jadi tidak ditampilkan di sini.
+There are also plain cuts for talking heads and events (`polos`), and `dinamis`, a fast talking head style. Highlight and motion graphic styles are 9:16 only.
 
-## Yang diperiksa sebelum diserahkan
+## Checked before delivery
 
-`afk qc` mengukur file MP4 yang sudah jadi. Kalau ada yang gagal, `afk serah` menolak menyerahkannya.
+`afk qc` measures the finished MP4. If something fails, `afk serah` (hand over) refuses to deliver it.
 
-| Diperiksa | Contoh yang ditolak |
+| Checked | Rejected, for example |
 |---|---|
-| Ucapan | kata terpotong di sambungan |
-| Teks layar | muncul tidak pas dengan ucapannya |
-| Suara | keras rata-rata lebih dari 1 LUFS (satuan keras suara) di luar −14, atau bunyi klik di sambungan |
-| Musik | menutupi orang bicara |
-| Gambar | frame hitam, durasi yang meleset |
+| Speech | a word clipped at a cut |
+| Captions | text that is out of step with the voice |
+| Sound | average loudness more than 1 LUFS (loudness unit) away from −14, or a click at a cut |
+| Music | music that covers the speaker |
+| Picture | black frames, wrong length |
 
-Setelah itu satu agen terpisah menonton hasilnya sebagai pengkritik, paling banyak dua putaran.
+After that, a separate agent watches the result as a critic, for two rounds at most.
 
-## Kebutuhan
+## Requirements
 
 - [Claude Code](https://code.claude.com)
-- Python 3.10 sampai 3.13
-- FFmpeg 6 atau lebih baru
-- Node 22.19 atau lebih baru
-- Chrome atau Edge
-- Huruf Inter dan Kaushan Script, gratis di [Google Fonts](https://fonts.google.com)
+- Python 3.10 to 3.13
+- FFmpeg 6 or newer
+- Node 22.19 or newer
+- Chrome or Edge
+- The Inter and Kaushan Script fonts, free on [Google Fonts](https://fonts.google.com)
 
-Skill ini dibuat dan dipakai di Windows 11. Kodenya menyiapkan macOS dan Linux, tetapi belum diuji di sana.
+Built and used on Windows 11. The code prepares for macOS and Linux, but it has not been tested there.
 
-## Pasang di Windows
+## Install on Windows
 
-Di halaman GitHub, klik **Code**, lalu **Download ZIP**, dan ekstrak. Taruh foldernya di tempat tetap, karena skill memanggil program di dalamnya. Buka PowerShell di folder itu, lalu jalankan satu per satu:
+On the GitHub page, click **Code**, then **Download ZIP**, and extract it. Keep the folder in a permanent place, because the skill calls the program inside it. Open PowerShell in that folder and run these one by one:
 
 ```powershell
 winget install --id Python.Python.3.12 -e
@@ -84,7 +88,7 @@ winget install --id Gyan.FFmpeg -e
 winget install --id OpenJS.NodeJS.LTS -e
 ```
 
-Tutup PowerShell dan buka lagi di folder yang sama:
+Close PowerShell and open it again in the same folder:
 
 ```powershell
 py -3.12 -m venv .venv
@@ -94,37 +98,36 @@ npm ci
 .venv\Scripts\afk pasang
 ```
 
-- `afk cek --ukur` menyebut yang masih kurang, lalu mengunduh dan memilih model transkripsi (pengubah ucapan menjadi teks) yang sanggup dijalankan laptopmu. Langkah ini wajib.
-- `afk pasang` menyalin skill ke `~/.claude/skills/afk-editor`. Ulangi kalau foldernya dipindah.
-- Model pemotong orang (176 MB) diunduh sendiri saat pertama kali dibutuhkan.
+- `afk cek --ukur` (check and measure) names what is missing, then downloads and picks a transcription model your laptop can run. This step is required.
+- `afk pasang` (install) copies the skill to `~/.claude/skills/afk-editor`. Run it again if you move the folder.
+- The model that cuts people out of the background (176 MB) downloads itself the first time it is needed.
 
-Di macOS dan Linux, ganti `py -3.12` dengan `python3` dan `.venv\Scripts\` dengan `.venv/bin/`.
+On macOS and Linux, use `python3` instead of `py -3.12`, and `.venv/bin/` instead of `.venv\Scripts\`.
 
-## Pakai
+## Use
 
-Buka Claude Code, lalu tulis:
+Open Claude Code and write:
 
 ```text
-Edit video di folder D:\Rekaman\wawancara jadi reels 60 detik
+Edit the video in D:\Footage\interview into a 60-second reel
 ```
 
-- Rekaman asli hanya dibaca. Semua hasil masuk ke folder `edit` di dalam folder rekaman itu.
-- Gambar contoh dan transkrip dibaca oleh Claude. File video utuh tidak dikirim.
-- Sediakan ruang kosong di drive tempat rekaman, karena file kerja dan hasil render disimpan di sana.
-- Bahasa ucapan bawaannya Indonesia. Sebutkan kalau rekamannya berbahasa lain.
-- Suara dari mikrofon jauh di ruangan bergema sering salah ditranskrip. Periksa teks di layar sebelum tayang.
+- Your original footage is only read. Results go into an `edit` folder inside the footage folder.
+- Claude reads sample images and the transcript. The full video file is not sent.
+- Speech is assumed to be Indonesian. Say so if your footage is in another language.
+- Distant microphones in echoing rooms are often transcribed wrongly.
 
-Gaya potongan dan teksnya bisa ditiru dari video contohmu: minta Claude membuat profil gaya dari video itu.
+You can also have the cutting and caption style copied from a video you like: ask Claude to make a style profile from it.
 
-## Batasan
+## Limits
 
-- Ucapan yang tidak jelas bisa salah ditranskrip. Baca teks layar dan nama orang sebelum tayang.
-- Claude melihat gambar dan mengukur suara, tetapi tidak mendengar seperti manusia. Dengarkan sekali sebelum diunggah.
-- Render memakan waktu dan ruang disk. Satu video dua menit meninggalkan file kerja beberapa GB di folder `edit`.
-- Pemakaian Claude Code mengikuti paketmu. Yang gratis adalah alat dan render di laptop.
-- Petunjuk, pesan, dan teks bawaannya berbahasa Indonesia.
+- Unclear speech can be transcribed wrongly. Read the on-screen text and names before posting.
+- Claude sees pictures and measures sound, but does not hear like a person. Listen once before you upload.
+- Rendering takes time and disk space. A two-minute video can leave several GB of working files in `edit`.
+- Claude Code usage follows your plan. The tools and the rendering on your laptop are free.
+- The skill's instructions, messages and command names are in Indonesian.
 
-## Untuk yang mengubah kodenya
+## For developers
 
 ```powershell
 .venv\Scripts\python -m pip install -e ".[dev]"
@@ -133,10 +136,10 @@ Gaya potongan dan teksnya bisa ditiru dari video contohmu: minta Claude membuat 
 .venv\Scripts\python scripts\scan_slop.py
 ```
 
-Kode seperti `AC-12` dan `EC-05` di komentar dan nama test adalah nomor syarat dari dokumen perencanaan yang tidak disertakan.
+Codes such as `AC-12` and `EC-05` in comments and test names refer to a planning document that is not included.
 
-## Lisensi
+## License
 
-Kode afk-cut memakai lisensi [MIT](LICENSE) © Afiq K. Di dalam Claude Code skill ini bernama `afk-editor`. Huruf, model, dan gambar contoh dari pihak lain punya lisensinya sendiri, tercatat di [`KREDIT-KODE.md`](KREDIT-KODE.md).
+The afk-cut code is under the [MIT license](LICENSE) © Afiq K. Inside Claude Code the skill is called `afk-editor`. Fonts, models and gallery footage from other people keep their own licenses, listed in [`KREDIT-KODE.md`](KREDIT-KODE.md).
 
-Skill saudaranya untuk motion graphic dari nol: [afk-motion-studio](https://github.com/afiqfiles-max/afk-motion-studio).
+Its sibling for motion graphics from scratch: [afk-motion-studio](https://github.com/afiqfiles-max/afk-motion-studio).
