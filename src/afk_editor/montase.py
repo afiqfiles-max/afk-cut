@@ -8,14 +8,13 @@ revising one leaves the others alone (AC-30).
 import os
 import subprocess
 import zlib
-from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 from typing import NamedTuple
 
 import numpy as np
 
 from . import ambang, brief, dinamis, edl, grafis, media, orang, subtitle
-from .alat import Gagal
+from .alat import Gagal, kolam
 from .montase_alat import editorial, kinetik, konser, layar, majalah, perjalanan, recap
 from .montase_alat.cahaya import accents
 from .montase_alat.huruf import Type, missing, too_long
@@ -719,7 +718,7 @@ def pieces(project: Path, plan: dict, clips: dict, looks, words, log) -> list[tu
         # Fetched here once, so the workers never race for it.
         orang.model_path()
         log(f"  menggambar {len(jobs)} bagian")
-        with ProcessPoolExecutor(max(1, (os.cpu_count() or 4) * 2 // 3)) as pool:
+        with kolam(max(1, (os.cpu_count() or 4) * 2 // 3)) as pool:
             waiting = [pool.submit(draw_chunk, *job) for job in jobs.values()]
             for n, one in enumerate(waiting, 1):
                 one.result()

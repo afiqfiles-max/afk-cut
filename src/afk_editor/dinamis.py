@@ -8,7 +8,6 @@ import hashlib
 import json
 import os
 import subprocess
-from concurrent.futures import ProcessPoolExecutor
 from functools import lru_cache
 from pathlib import Path
 
@@ -16,7 +15,7 @@ import cv2
 import numpy as np
 
 from . import ambang, edl, media, orang, tumpukan
-from .alat import Gagal
+from .alat import Gagal, kolam
 
 # Raised when a change here would make cached pictures look different.
 VERSION = 5
@@ -425,7 +424,7 @@ def follow_people(project: Path, people: list[dict], log) -> None:
     orang.model_path()
     log(f"  mencari pembicara di {len(missing)} bagian")
     (project / "edit" / "bagian").mkdir(parents=True, exist_ok=True)
-    with ProcessPoolExecutor(max(1, min(3, (os.cpu_count() or 4) // 4))) as pool:
+    with kolam(max(1, min(3, (os.cpu_count() or 4) // 4))) as pool:
         for _ in pool.map(track, [project] * len(missing), missing):
             pass
 
@@ -759,7 +758,7 @@ def pieces(project: Path, plan: dict, clips: dict, looks, groups: list[dict], lo
     follow_people(project, [s for s in specs if s["bicara"]], log)
     if jobs:
         log(f"  menggambar {len(jobs)} bagian")
-        with ProcessPoolExecutor(max(1, cores * 2 // 3)) as pool:
+        with kolam(max(1, cores * 2 // 3)) as pool:
             waiting = [pool.submit(draw_chunk, *job) for job in jobs.values()]
             for n, one in enumerate(waiting, 1):
                 one.result()

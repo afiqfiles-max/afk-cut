@@ -18,7 +18,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-dev = ["pytest", "ruff"]
+dev = ["pytest", "pytest-timeout", "pytest-xdist", "ruff"]
 
 [project.scripts]
 afk = "afk_editor.cli:main"
@@ -31,7 +31,7 @@ afk_editor = ["grafis_alat/*", "adegan_alat/*", "adegan_alat/*/*", "panggung_ala
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-addopts = "-m 'not nyata'"
+addopts = "-m 'not nyata' -n auto --timeout=240"
 markers = ["nyata: butuh footage asli atau model transkripsi sungguhan"]
 
 [tool.ruff]

@@ -3,6 +3,8 @@
 import json
 import os
 import subprocess
+from concurrent.futures import ProcessPoolExecutor
+from multiprocessing import get_context
 from pathlib import Path
 
 
@@ -12,6 +14,11 @@ class Gagal(Exception):
 
 def home() -> Path:
     return Path(os.environ.get("AFK_HOME") or Path.home() / ".afk-editor")
+
+
+def kolam(workers: int) -> ProcessPoolExecutor:
+    """Workers start clean: a forked copy of a parent that already has threads can freeze."""
+    return ProcessPoolExecutor(workers, mp_context=get_context("spawn"))
 
 
 def run(args: list, timeout: float | None = None, cwd: Path | None = None, env=None):
