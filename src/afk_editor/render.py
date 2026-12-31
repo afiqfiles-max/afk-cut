@@ -3,7 +3,6 @@
 import hashlib
 import json
 import os
-from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 import numpy as np
@@ -23,7 +22,7 @@ from . import (
     subtitle,
     tumpukan,
 )
-from .alat import Gagal, ffmpeg, read_json, write_json
+from .alat import Gagal, ffmpeg, kolam, read_json, write_json
 from .baca import Log
 
 # Raised when a change here would make cached segments look different.
@@ -139,7 +138,7 @@ def steady(project: Path, plan: dict, clips: dict, lut: Path | None, log) -> Non
         return
     log(f"  menyamakan gerak {len(jobs)} potongan ke {plan['fps']} fps")
     (project / "edit" / "bagian").mkdir(parents=True, exist_ok=True)
-    with ProcessPoolExecutor(max(1, (os.cpu_count() or 4) // 2)) as pool:
+    with kolam(max(1, (os.cpu_count() or 4) // 2)) as pool:
         for one in [pool.submit(dinamis.draw_steady, project, s, t) for t, s in jobs.items()]:
             one.result()
 

@@ -10,7 +10,7 @@ import os
 import re
 import shutil
 import subprocess
-from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor, as_completed
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 import cv2
@@ -18,7 +18,7 @@ import numpy as np
 from PIL import ImageColor
 
 from . import ambang, brief, dinamis, edl, grafis, orang, panggung, subtitle, tumpukan
-from .alat import Gagal, ffmpeg, read_json, run, write_json
+from .alat import Gagal, ffmpeg, kolam, read_json, run, write_json
 from .cek import find_browser
 from .media import sha256
 
@@ -493,7 +493,7 @@ def film_frames(project: Path, plan: dict, clips: dict, looks, log) -> list[str]
                 jobs.append((project, spec, first, last, str(store / code)))
     if jobs:
         log(f"  menyiapkan gambar, {len(jobs)} bagian")
-        with ProcessPoolExecutor(_workers()) as pool:
+        with kolam(_workers()) as pool:
             for one in [pool.submit(draw_film, *job) for job in jobs]:
                 one.result()
     return names
@@ -545,7 +545,7 @@ def cutouts(project: Path, names: list[str], notes: dict, plan: dict, log) -> li
         orang.model_path()
         parts = [missing[i : i + 15] for i in range(0, len(missing), 15)]
         quick = bool(plan.get("draf"))
-        with ProcessPoolExecutor(_workers()) as pool:
+        with kolam(_workers()) as pool:
             for one in [pool.submit(cut_people, part, quick) for part in parts]:
                 one.result()
     return [
